@@ -1,1 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cổng truy cập hệ thống làm bài thi AI Quiz Generator.">
+  <title>AIQuizGenerator - Làm bài thi</title>
+  <style>
+    *{box-sizing:border-box}
+    html,body{margin:0;width:100%;height:100%;font-family:Arial,sans-serif;background:#f4f6fb}
+    .app{position:fixed;inset:0;display:flex;flex-direction:column}
+    header{height:48px;flex:0 0 48px;display:flex;align-items:center;padding:0 16px;background:#fff;border-bottom:1px solid #e5e7eb;color:#243247;font-weight:700}
+    header span{font-size:17px}
+    main{position:relative;flex:1;min-height:0}
+    iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+    .loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#f4f6fb;color:#536174;font-size:16px;pointer-events:none;animation:hide 0s 2s forwards}
+    @keyframes hide{to{opacity:0;visibility:hidden}}
+    @media(max-width:600px){header{height:42px;flex-basis:42px}header span{font-size:15px}}
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header><span>AIQuizGenerator · Hệ thống làm bài thi</span></header>
+    <main>
+      <div class="loading">Đang tải hệ thống làm bài thi...</div>
+      <iframe
+        src="https://script.google.com/macros/s/AKfycbwK3XnWKFDYbd7UIMsTxDHq9NrAHPF7e8V76ox7U_7XLG1E28HUznQs62k3SNVibyjQjA/exec"
+        title="AIQuizGenerator - Làm bài thi"
+        allow="clipboard-read; clipboard-write; fullscreen"
+        allowfullscreen>
+      </iframe>
+    </main>
+  </div>
+</body>
+</html>
 
